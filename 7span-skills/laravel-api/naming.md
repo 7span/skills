@@ -49,7 +49,9 @@ Flag a boolean without one of these prefixes (`$active`, `$paid`, `mandatory`).
 | Service          | `{Resource}Service`               | `TaskService`                  |
 | Enum             | `{Resource}{Field}`               | `TaskStatus`                   |
 | Job              | Action                            | `SendEmailNotification`        |
-| Command          | Action + `Command`                | `PublishScheduledPostsCommand` |
-| Mailable         | Purpose + `Mail`                  | `AccountActivatedMail`         |
+| Command          | Action                            | `PublishScheduledPosts`        |
+| Mailable         | Purpose                           | `AccountActivated`             |
+
+Do not add a `Command`, `Mail`, `Job`, `Notification`, `Event` or `Listener` suffix; Laravel does not use one for these classes (`make:command SendEmails`, `make:mail OrderShipped`).
 
 Import a Resource with an alias: `use App\Http\Resources\Task\Resource as TaskResource;`.
