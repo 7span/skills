@@ -41,7 +41,7 @@ Skills load automatically, or you can call one directly, for example `/7span-ski
 
 The core plugin: the opinionated patterns we follow at 7Span. Each skill covers one of:
 
-- **Technology**: rules for a specific tool, such as Tailwind CSS, Directus or JavaScript.
+- **Technology**: rules for specific tools and technologies, such as Tailwind CSS, Directus, JavaScript, and Laravel APIs.
 - **Use case**: a specific task within a technology, such as generating Directus types.
 - **Convention**: how code is written, such as file naming, comments or icons.
 - **Pattern**: how the application works, such as routes, list pages and item pages.
@@ -53,26 +53,7 @@ Only relevant if you use [shadcndesign.com](https://shadcndesign.com/) Pro Block
 
 ## How to contribute
 
-Contributions are welcome through pull requests. A good skill captures a decision your team has already made, so the agent stops guessing.
-
-In your PR, explain:
-
-1. **The problem**: what goes wrong or stays inconsistent today.
-2. **Why it's needed**: why this approach over the alternatives.
-3. **How it helps**: what changes once the agent follows it.
-4. **A small example**: the code or behaviour before and after.
-
-### Be specific, not generic
-
-Agents already know general best practices. A skill is only useful when it states a concrete, opinionated choice.
-
-| Avoid (generic) | Prefer (specific) |
-| --- | --- |
-| Use a consistent color scheme across the project. | Create `primary` and `secondary` color variants in Tailwind and use them in classes (`bg-primary-500`, not `bg-blue-500`). |
-| Avoid duplicate code. | If the same logic is used more than 2 times, move it to a function and import it everywhere it's used. |
-| Name database tables properly. | Name Directus tables in plural `snake_case` without a `master_` prefix (`countries`, not `master_countries`). |
-
-If a rule could apply to any team in the world, it probably doesn't belong here.
+Contributions are welcome through pull requests. A good skill captures a decision your team has already made, so the agent stops guessing. See [CONTRIBUTING.md](CONTRIBUTING.md) for what to include and where things go.
 
 ## Author
 
