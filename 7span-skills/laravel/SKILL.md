@@ -1,5 +1,5 @@
 ---
-name: laravel-api
+name: laravel
 description: "7Span Laravel API rules: endpoint layers (routes, controllers, FormRequests, services, models, resources), authorization, media, response shapes, errors, query parameters, PHP code style, naming and Scramble API docs. Use when building, reviewing or refactoring a Laravel REST API."
 ---
 
