@@ -17,6 +17,7 @@ Marketplace owner: Harsh Kansagara (harsh@7span.com). Copyright: 7Span Internet 
 - `7span-skills/<technology>/SKILL.md`: one skill per technology (`css`, `directus`, `html`, `javascript`, `tailwind`), invoked as `/7span-skills:<technology>`. Technology-specific rules, with a section per use case.
 - `7span-skills/conventions/SKILL.md`: the `conventions` skill. It maps the `<name>.md` files beside it: how code is written (file and variable naming, icons, fonts, comments, list page implementation), read on demand.
 - `7span-skills/patterns/SKILL.md`: the `patterns` skill. It maps the `<name>.md` files beside it: how the application works (app overview, routes, list pages, item pages), read on demand.
+- `7span-skills/laravel/SKILL.md`: the `laravel` skill. It maps the `<name>.md` files beside it: how Laravel REST APIs are built (endpoint layers, responses, code style, naming, Scramble docs), read on demand.
 - `7span-skills/<technology>/snippets/<use-case>/`: code snippets as real files (`.ts`, `.json`, ...), not pasted into markdown. Link them with relative paths from the `SKILL.md` that uses them.
 - `shadcn-design/` is the second plugin (`"source": "./shadcn-design"`) defined only by its `marketplace.json` entry. Each subfolder is a standalone skill with a `SKILL.md` (`pro-blocks-*`, `shadcn-design-*`).
 
