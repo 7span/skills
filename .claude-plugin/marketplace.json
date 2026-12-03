@@ -18,6 +18,7 @@
         "./flutter",
         "./html",
         "./javascript",
+        "./laravel-api",
         "./patterns",
         "./tailwind"
       ],
