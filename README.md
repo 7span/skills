@@ -41,7 +41,7 @@ Skills load automatically, or you can call one directly, for example `/7span-ski
 
 The core plugin: the opinionated patterns we follow at 7Span. Each skill covers one of:
 
-- **Technology**: rules for specific tools and technologies, such as Tailwind CSS, Directus, JavaScript, and Laravel APIs.
+- **Technology**: rules for specific tools and technologies, such as Tailwind CSS, Directus, JavaScript, Laravel APIs and Odoo modules.
 - **Use case**: a specific task within a technology, such as generating Directus types.
 - **Convention**: how code is written, such as file naming, comments or icons.
 - **Pattern**: how the application works, such as routes, list pages and item pages.
