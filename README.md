@@ -24,28 +24,70 @@ That's it. The skills are added to your project and your agent loads them when t
 
 ### Claude
 
-In Claude, go to **Settings > Customize > Plugins**, search for **7Span Skills** and install it.
+Install `7span-core` plus the plugin for your stack. In Claude, go to **Settings > Customize > Plugins**, search for **7Span** and install them.
 
-In Claude Code, you can also install it from the terminal:
+In Claude Code, you can also install them from the terminal:
 
 ```
 /plugin marketplace add 7span/skills
-/plugin install 7span-skills@7span
+/plugin install 7span-core@7span
+/plugin install 7span-javascript@7span
+/plugin install 7span-web@7span
 ```
 
-Skills load automatically, or you can call one directly, for example `/7span-skills:tailwind`.
+Skills load automatically, or you can call one directly, for example `/7span-web:tailwind`.
 
 ## Plugins
 
-### 7span-skills
+Skills are split into plugins by stack, so you only install the rules for the stacks you work on. `7span-core` holds the reasoning and recommended defaults shared by every stack; each stack plugin holds the syntax and examples for its technology.
 
-The core plugin: the opinionated patterns we follow at 7Span. Each skill covers one of:
+| Plugin              | Skills                                                  | Install when                                                        | Use with                                          |
+| ------------------- | ------------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------- |
+| `7span-core`        | `core` (comments, components, constants, icons, fonts)  | Always: these apply to every stack                                  | Every other plugin                                |
+| `7span-javascript`  | `javascript`                                            | You write JavaScript or TypeScript (Node, React, Vue, Next, Nuxt)   | `7span-core`                                      |
+| `7span-web`         | `html`, `css`, `tailwind`                               | You build web frontends                                             | `7span-core`, `7span-javascript`                  |
+| `7span-react`      | `react`                                                 | You build with React or Next.js                                     | `7span-core`, `7span-javascript`, `7span-web`     |
+| `7span-vue`        | `vue`                                                   | You build with Vue or Nuxt                                          | `7span-core`, `7span-javascript`, `7span-web`     |
+| `7span-admin-panel` | `admin-panel`                                           | You design or build admin panels, dashboards or apps behind a login | `7span-core`, `7span-javascript`, `7span-web`     |
+| `7span-ui`          | `ui`                                                    | You design UI in Figma or Claude Design                             | `7span-core`, `7span-admin-panel` for admin panels |
+| `7span-laravel`     | `laravel`                                               | You build Laravel APIs                                              | `7span-core`                                      |
+| `7span-flutter`     | `flutter`                                               | You build Flutter apps                                              | `7span-core`                                      |
+| `7span-directus`    | `directus`                                              | You use Directus as the backend                                     | `7span-core`, `7span-javascript`                  |
+| `7span-supabase`    | `supabase`                                              | You use Supabase as the backend                                     | `7span-core`, `7span-javascript`                  |
+| `7span-devops`      | `devops`                                                | You set up deployment, hosting, CI/CD or infrastructure             | `7span-core`                                      |
+| `shadcn-design`     | Pro Blocks and Figma kit skills                         | You use shadcndesign.com (see below)                                | `7span-core`, `7span-javascript`, `7span-web`, `7span-react`, `7span-ui` |
+
+`7span-core` holds only the reasoning and defaults, so always install it with the stack plugin that shows the syntax. Directus and Supabase pair with `7span-javascript` because their generated types, SDK calls and Edge Functions are TypeScript.
+
+### Common setups
+
+| Project                                       | Install                                                                                     |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| Admin panel on Directus (Nuxt or Next)        | `7span-core`, `7span-javascript`, `7span-web`, `7span-vue` or `7span-react`, `7span-admin-panel`, `7span-directus`        |
+| Admin panel on Supabase (Nuxt or Next)        | `7span-core`, `7span-javascript`, `7span-web`, `7span-vue` or `7span-react`, `7span-admin-panel`, `7span-supabase`        |
+| Admin panel on a Laravel API                  | `7span-core`, `7span-javascript`, `7span-web`, `7span-vue` or `7span-react`, `7span-admin-panel`, `7span-laravel`         |
+| Marketing site or landing page                | `7span-core`, `7span-javascript`, `7span-web`, `7span-vue` or `7span-react`                                             |
+| Laravel API only                              | `7span-core`, `7span-laravel`                                                               |
+| Flutter app                                   | `7span-core`, `7span-flutter`                                                               |
+| Node service                                  | `7span-core`, `7span-javascript`                                                            |
+| Designing an admin panel                      | `7span-core`, `7span-ui`, `7span-admin-panel`                                               |
+
+Each skill covers one of:
 
 - **Technology**: rules for specific tools and technologies, such as Tailwind CSS, Directus, JavaScript, and Laravel APIs.
 - **Use case**: a specific task within a technology, such as generating Directus types.
 - **Convention**: how code is written, such as file naming, comments or icons.
-- **Pattern**: how the application works, such as routes, list pages and item pages.
+- **Pattern**: how the application works, such as routes, list pages and item pages of an admin panel.
 - **Code snippets**: ready-to-use files, such as scripts and config, that a skill points to.
+
+### Migrating from 7span-skills
+
+The `7span-skills` plugin was removed in favour of the plugins above. Uninstall it and install `7span-core` plus your stack plugins:
+
+```
+/plugin uninstall 7span-skills@7span
+/plugin install 7span-core@7span
+```
 
 ### shadcn-design
 

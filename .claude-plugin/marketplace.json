@@ -4,23 +4,197 @@
     "name": "Harsh Kansagara",
     "email": "harsh@7span.com"
   },
+  "renames": {
+    "7span-skills": null
+  },
+  "forceRemoveDeletedPlugins": true,
   "plugins": [
     {
-      "name": "7span-skills",
-      "source": "./7span-skills",
-      "description": "Opinionated coding patterns, technology rules, code snippets and NPM packages for developing web applications.",
-      "version": "0.14.0",
+      "name": "7span-core",
+      "source": "./core",
+      "description": "7Span conventions shared by every stack: the reasoning and recommended defaults for comments, components, constants, icons and fonts. Install it alongside your stack plugins.",
+      "version": "1.0.0",
       "strict": false,
       "skills": [
-        "./conventions",
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-javascript",
+      "source": "./javascript",
+      "description": "7Span rules for JavaScript and TypeScript in Node, React, Vue, Next, Nuxt and other projects.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-web",
+      "source": "./web",
+      "description": "7Span rules for HTML, CSS and Tailwind CSS.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
         "./css",
-        "./directus",
-        "./flutter",
         "./html",
-        "./javascript",
-        "./laravel",
-        "./patterns",
         "./tailwind"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-react",
+      "source": "./react",
+      "description": "7Span rules for React and Next.js.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-vue",
+      "source": "./vue",
+      "description": "7Span rules for Vue and Nuxt.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-admin-panel",
+      "source": "./admin-panel",
+      "description": "7Span patterns for designing and building admin panels, dashboards and authenticated web apps.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-ui",
+      "source": "./ui",
+      "description": "7Span rules for designing UI in Figma and Claude Design.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-laravel",
+      "source": "./laravel",
+      "description": "7Span rules for building Laravel REST APIs.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-flutter",
+      "source": "./flutter",
+      "description": "7Span rules for Flutter and Dart apps.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-directus",
+      "source": "./directus",
+      "description": "7Span rules for Directus backends.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-supabase",
+      "source": "./supabase",
+      "description": "7Span rules for Supabase backends.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
+      "name": "7span-devops",
+      "source": "./devops",
+      "description": "7Span rules for deployment, hosting, CI/CD and infrastructure.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
       ],
       "author": {
         "name": "Harsh Kansagara",

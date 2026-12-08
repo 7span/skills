@@ -23,10 +23,28 @@ If a rule could apply to any team in the world, it probably doesn't belong here.
 
 ## Where things go
 
-- **Technology**: `7span-skills/<technology>/SKILL.md`, one skill per technology. Use cases are sections inside it.
-- **Convention** (how code is written): a `<name>.md` file in `7span-skills/conventions/`, mapped in that folder's `SKILL.md`.
-- **Pattern** (how the application works): a `<name>.md` file in `7span-skills/patterns/`, mapped in that folder's `SKILL.md`.
-- **Code snippet**: a real file (`.ts`, `.json`, ...) in `7span-skills/<technology>/snippets/<use-case>/`, linked with a relative path from the `SKILL.md` that uses it. Don't paste snippets into markdown.
+Skills are grouped into plugins by stack. Each plugin has its own folder:
+
+| Plugin              | Folder         | For                                                                 |
+| ------------------- | -------------- | ------------------------------------------------------------------- |
+| `7span-core`        | `core/`        | Reasoning and recommended defaults that apply to every stack        |
+| `7span-javascript`  | `javascript/`  | JavaScript and TypeScript (Node, React, Vue, Next, Nuxt)            |
+| `7span-web`         | `web/`         | HTML, CSS and Tailwind CSS, one folder per skill                    |
+| `7span-react`       | `react/`       | React and Next.js                                                   |
+| `7span-vue`         | `vue/`         | Vue and Nuxt                                                        |
+| `7span-admin-panel` | `admin-panel/` | Designing and building admin panels and authenticated web apps      |
+| `7span-ui`          | `ui/`          | UI design in Figma and Claude Design                                |
+| `7span-laravel`     | `laravel/`     | Laravel APIs                                                        |
+| `7span-flutter`     | `flutter/`     | Flutter apps                                                        |
+| `7span-directus`    | `directus/`    | Directus                                                            |
+| `7span-supabase`    | `supabase/`    | Supabase                                                            |
+| `7span-devops`      | `devops/`      | Deployment, hosting, CI/CD and infrastructure                       |
+
+- **Technology**: a plugin with one skill keeps its `SKILL.md` at the top of its folder (`laravel/SKILL.md`); a new technology gets its own plugin and folder. In `web/`, each technology has its own folder (`web/tailwind/SKILL.md`). Use cases are sections inside it.
+- **Convention for every stack**: split it in two. The reasoning and recommended defaults go in a `<name>.md` file in `core/`, mapped in `core/SKILL.md`, with no code. The syntax, packages, file locations and examples go in each technology skill (for example `javascript/<name>.md`, or a section in `flutter/SKILL.md`).
+- **Convention for one technology** (such as file naming in JavaScript): a `<name>.md` file in that technology's folder, mapped in its `SKILL.md`.
+- **Admin panel pattern** (how an admin panel or authenticated web app works): a `<name>.md` file in `admin-panel/`, mapped in its `SKILL.md`.
+- **Code snippet**: a real file (`.ts`, `.json`, ...) in `<skill-folder>/snippets/<use-case>/`, linked with a relative path from the `SKILL.md` that uses it. Don't paste snippets into markdown.
 - **shadcn-design**: each subfolder of `shadcn-design/` is a standalone skill with its own `SKILL.md`.
 
 ## Rules
@@ -36,7 +54,9 @@ If a rule could apply to any team in the world, it probably doesn't belong here.
 - A technology skill folder is named after the technology, and the `name` in its `SKILL.md` matches the folder.
 - The `description` in `SKILL.md` must say what the skill covers and when to use it, since that decides when the agent loads it.
 - Quote `description` and `argument-hint` in `SKILL.md` frontmatter. An unquoted colon breaks YAML parsing and the skill disappears from skills.sh.
-- Add every new skill to the `skills` list of its plugin in `.claude-plugin/marketplace.json`; skills.sh only discovers it that way.
+- Add every new skill to the `skills` list of its plugin in `.claude-plugin/marketplace.json`; skills.sh only discovers it that way. A new stack gets its own plugin entry and folder.
+- Skill names must be unique across all plugins.
+- Relative links only work inside one plugin. To point to a skill in another plugin, name it ("the `core` skill (`7span-core` plugin)") instead of linking to its path.
 - Bump the plugin's `version` in `.claude-plugin/marketplace.json` when you change its contents.
 - Keep fixed paths and names (script locations, output paths, npm script names) identical across projects and frameworks.
 - Store snippets exactly as written; don't reformat existing ones in an unrelated PR.
