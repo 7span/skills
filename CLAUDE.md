@@ -4,26 +4,31 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A Claude Code marketplace (`7span`) with two plugins:
+A Claude Code marketplace (`7span`) with plugins split by stack, so people install only the rules for the stacks they use:
 
-- `7span-skills`: opinionated coding patterns, technology rules, code snippets and NPM packages for web development. It is documentation only: there is no build, lint or test tooling, and the snippets are reference files, not a runnable project.
-- `shadcn-design`: skills for shadcndesign.com Pro Blocks (Next.js) and the shadcn/ui kit for Figma.
+- `7span-core` (`core/`): the reasoning and recommended defaults shared by every stack (comments, components, constants, icons, fonts). No syntax or examples: those live in the technology skills. Installed alongside the stack plugins.
+- `7span-javascript` (`javascript/`): JavaScript and TypeScript in Node, React, Vue, Next, Nuxt; also owns file naming.
+- `7span-web` (`web/`): HTML, CSS and Tailwind CSS.
+- `7span-admin-panel` (`admin-panel/`): patterns for designing and building admin panels and authenticated web apps, including the directory structure of list and item pages.
+- `7span-react` (`react/`, React and Next.js), `7span-vue` (`vue/`, Vue and Nuxt), `7span-ui` (`ui/`, UI design in Figma and Claude Design), `7span-devops` (`devops/`), `7span-laravel` (`laravel/`), `7span-flutter` (`flutter/`), `7span-directus` (`directus/`), `7span-supabase` (`supabase/`): one technology each.
+- `shadcn-design` (`shadcn-design/`): skills for shadcndesign.com Pro Blocks (Next.js) and the shadcn/ui kit for Figma.
+
+The `7span-*` plugins are documentation only: there is no build, lint or test tooling, and the snippets are reference files, not a runnable project.
 
 Marketplace owner: Harsh Kansagara (harsh@7span.com). Copyright: 7Span Internet Private Limited. License: MIT. Published from GitHub `7span/skills`.
 
 ## Structure
 
-- `.claude-plugin/marketplace.json` lists both plugins; it is the only manifest: both plugins are defined there with `"strict": false` and no `plugin.json` (each plugin sets `"source"` to its folder and lists its skill folders in `"skills"` relative to that source, e.g. `"./7span-skills"` with `"./tailwind"`).
-- `7span-skills/<technology>/SKILL.md`: one skill per technology (`css`, `directus`, `html`, `javascript`, `tailwind`), invoked as `/7span-skills:<technology>`. Technology-specific rules, with a section per use case.
-- `7span-skills/conventions/SKILL.md`: the `conventions` skill. It maps the `<name>.md` files beside it: how code is written (file and variable naming, icons, fonts, comments, list page implementation), read on demand.
-- `7span-skills/patterns/SKILL.md`: the `patterns` skill. It maps the `<name>.md` files beside it: how the application works (app overview, routes, list pages, item pages), read on demand.
-- `7span-skills/laravel/SKILL.md`: the `laravel` skill. It maps the `<name>.md` files beside it: how Laravel REST APIs are built (endpoint layers, responses, code style, naming, Scramble docs), read on demand.
-- `7span-skills/<technology>/snippets/<use-case>/`: code snippets as real files (`.ts`, `.json`, ...), not pasted into markdown. Link them with relative paths from the `SKILL.md` that uses them.
-- `shadcn-design/` is the second plugin (`"source": "./shadcn-design"`) defined only by its `marketplace.json` entry. Each subfolder is a standalone skill with a `SKILL.md` (`pro-blocks-*`, `shadcn-design-*`).
+- `.claude-plugin/marketplace.json` lists every plugin; it is the only manifest: each plugin is defined there with `"strict": false` and no `plugin.json` (each plugin sets `"source"` to its folder and lists its skill folders in `"skills"` relative to that source).
+- A plugin with one skill keeps that skill at the top of its folder: `<plugin-folder>/SKILL.md` plus the `<name>.md` files it maps, with `"skills": ["./"]` (e.g. `core/`, `javascript/`, `react/`, `vue/`, `ui/`, `devops/`, `laravel/`, `flutter/`, `admin-panel/`). The skill `name` matches the folder, invoked as `/7span-<folder>:<folder>` (e.g. `/7span-laravel:laravel`).
+- A plugin with several skills has one folder per skill: `web/<technology>/SKILL.md`, invoked as `/7span-web:<technology>`.
+- `core/`: each `<name>.md` holds only the reasoning and recommended defaults. The syntax, packages, file locations and examples for a convention go in the technology skill (`javascript/<name>.md`, or a section of `flutter/SKILL.md`, `web/html/SKILL.md`, `web/css/SKILL.md`, `web/tailwind/SKILL.md`, `laravel/`).
+- Snippets: `<skill-folder>/snippets/<use-case>/` as real files (`.ts`, `.json`, ...), not pasted into markdown. Link them with relative paths from the `SKILL.md` that uses them.
+- `shadcn-design/`: each subfolder is a standalone skill with a `SKILL.md` (`pro-blocks-*`, `shadcn-design-*`).
 
-Install: `/plugin marketplace add 7span/skills`, then `/plugin install 7span-skills@7span` or `/plugin install shadcn-design@7span`. skills.sh: `npx skills add 7span/skills`.
+Install: `/plugin marketplace add 7span/skills`, then `/plugin install 7span-core@7span` plus stack plugins such as `/plugin install 7span-javascript@7span`. skills.sh: `npx skills add 7span/skills`.
 
-A new skill in either plugin must be added to the `skills` list of its entry in `marketplace.json`, since skills.sh only discovers it that way; a new convention or pattern file must be mapped in the `SKILL.md` of its skill (`conventions` or `patterns`). Quote `description` and `argument-hint` in `SKILL.md` frontmatter; unquoted colons break YAML parsing and the skill disappears from skills.sh. When changing contents, bump the plugin's `version` in its `marketplace.json` entry.
+A new skill must be added to the `skills` list of its plugin's entry in `marketplace.json`, since skills.sh only discovers it that way; a new `<name>.md` file must be mapped in the `SKILL.md` of its skill. Relative links work only inside one plugin, since each plugin is installed into its own folder: refer to a skill in another plugin by name (e.g. "the `core` skill (`7span-core` plugin)"), not by path. Skill names must be unique across all plugins, since skills.sh installs them by name. Quote `description` and `argument-hint` in `SKILL.md` frontmatter; unquoted colons break YAML parsing and the skill disappears from skills.sh. When changing contents, bump the plugin's `version` in its `marketplace.json` entry; each plugin has its own version.
 
 ## Conventions
 
