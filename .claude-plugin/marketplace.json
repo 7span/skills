@@ -4,6 +4,10 @@
     "name": "Harsh Kansagara",
     "email": "harsh@7span.com"
   },
+  "renames": {
+    "7span-skills": null
+  },
+  "forceRemoveDeletedPlugins": true,
   "plugins": [
     {
       "name": "7span-core",
