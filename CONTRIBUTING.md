@@ -26,6 +26,7 @@ If a rule could apply to any team in the world, it probably doesn't belong here.
 - **Technology**: `7span-skills/<technology>/SKILL.md`, one skill per technology. Use cases are sections inside it.
 - **Convention** (how code is written): a `<name>.md` file in `7span-skills/conventions/`, mapped in that folder's `SKILL.md`.
 - **Pattern** (how the application works): a `<name>.md` file in `7span-skills/patterns/`, mapped in that folder's `SKILL.md`.
+- **QA** (test cases and test automation): a `<name>.md` file in `7span-skills/qa/`, mapped in that folder's `SKILL.md`. If a topic needs more files, put extra docs in `7span-skills/qa/references/` and scripts in `7span-skills/qa/snippets/<topic>/`, linked from the topic file.
 - **Code snippet**: a real file (`.ts`, `.json`, ...) in `7span-skills/<technology>/snippets/<use-case>/`, linked with a relative path from the `SKILL.md` that uses it. Don't paste snippets into markdown.
 - **shadcn-design**: each subfolder of `shadcn-design/` is a standalone skill with its own `SKILL.md`.
 
@@ -44,3 +45,5 @@ If a rule could apply to any team in the world, it probably doesn't belong here.
 ## License
 
 By contributing, you agree that your contributions are licensed under the [MIT License](LICENSE).
+
+Some skills keep their own license instead, when the author chose one or the skill is adapted from third-party work. These carry a license file or a credit line next to the skill; for example `7span-skills/qa/` holds an Apache-2.0 skill and a skill credited to its original MIT author. Keep such notices in place, and do not remove or change a third-party license.
