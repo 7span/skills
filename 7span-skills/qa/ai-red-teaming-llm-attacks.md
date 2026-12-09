@@ -2,8 +2,8 @@
 
 Author: avadhraj-parmar. Licensed under Apache-2.0, see [LICENSE](snippets/ai-red-teaming-llm-attacks/LICENSE).
 
-A complete offensive reference for testing and manipulating LLMs and AI agents, distilled from a
-13-episode AI Red Teaming course. This is the **offensive counterpart** to the defensive
+A complete offensive reference for testing and manipulating LLMs and AI agents. This is the
+**offensive counterpart** to the defensive
 `detecting-ai-model-prompt-injection-attacks` skill: use them together to attack, then verify your
 detections.
 
