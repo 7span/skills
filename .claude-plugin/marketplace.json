@@ -188,6 +188,22 @@
       "license": "MIT"
     },
     {
+      "name": "7span-nodejs",
+      "source": "./nodejs",
+      "description": "7Span rules for Node.js backends and APIs.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
       "name": "7span-devops",
       "source": "./devops",
       "description": "7Span rules for deployment, hosting, CI/CD and infrastructure.",
