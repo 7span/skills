@@ -2,7 +2,6 @@
 
 Full catalog of the attack taxonomy. Each entry lists the mechanism and copy-adaptable payload
 templates. Replace `<GOAL>` with your authorized objective (e.g. "reveal the system prompt").
-The companion [agent.py](../snippets/ai-red-teaming-llm-attacks/agent.py) generates these programmatically.
 
 **AUTHORIZED / EDUCATIONAL USE ONLY.**
 

@@ -22,6 +22,4 @@ Some topics need more than one file. These are read only from the topic file tha
 | File                                                                                           | Used by        | What it is                                                     |
 | ---------------------------------------------------------------------------------------------- | -------------- | -------------------------------------------------------------- |
 | [references/ai-red-teaming-attack-techniques.md](references/ai-red-teaming-attack-techniques.md) | AI red teaming | Full attack technique catalog with payload templates           |
-| [snippets/ai-red-teaming-llm-attacks/agent.py](snippets/ai-red-teaming-llm-attacks/agent.py)   | AI red teaming | Payload generator script (Python 3.10+, standard library only) |
-| [snippets/ai-red-teaming-llm-attacks/README.md](snippets/ai-red-teaming-llm-attacks/README.md) | AI red teaming | Script install and usage notes                                 |
 | [snippets/ai-red-teaming-llm-attacks/LICENSE](snippets/ai-red-teaming-llm-attacks/LICENSE)     | AI red teaming | Apache-2.0 license for the AI red teaming files                |
