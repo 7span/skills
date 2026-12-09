@@ -54,6 +54,7 @@ Skills are split into plugins by stack, so you only install the rules for the st
 | `7span-flutter`     | `flutter`                                               | You build Flutter apps                                              | `7span-core`                                      |
 | `7span-directus`    | `directus`                                              | You use Directus as the backend                                     | `7span-core`, `7span-javascript`                  |
 | `7span-supabase`    | `supabase`                                              | You use Supabase as the backend                                     | `7span-core`, `7span-javascript`                  |
+| `7span-nodejs`      | `nodejs`                                                | You build a Node.js backend or API                                  | `7span-core`, `7span-javascript`                  |
 | `7span-devops`      | `devops`                                                | You set up deployment, hosting, CI/CD or infrastructure             | `7span-core`                                      |
 | `shadcn-design`     | Pro Blocks and Figma kit skills                         | You use shadcndesign.com (see below)                                | `7span-core`, `7span-javascript`, `7span-web`, `7span-react`, `7span-ui` |
 
@@ -69,7 +70,7 @@ Skills are split into plugins by stack, so you only install the rules for the st
 | Marketing site or landing page                | `7span-core`, `7span-javascript`, `7span-web`, `7span-vue` or `7span-react`                                             |
 | Laravel API only                              | `7span-core`, `7span-laravel`                                                               |
 | Flutter app                                   | `7span-core`, `7span-flutter`                                                               |
-| Node service                                  | `7span-core`, `7span-javascript`                                                            |
+| Node service                                  | `7span-core`, `7span-javascript`, `7span-nodejs`                                            |
 | Designing an admin panel                      | `7span-core`, `7span-ui`, `7span-admin-panel`                                               |
 
 Each skill covers one of:

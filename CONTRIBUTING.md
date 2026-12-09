@@ -38,6 +38,7 @@ Skills are grouped into plugins by stack. Each plugin has its own folder:
 | `7span-flutter`     | `flutter/`     | Flutter apps                                                        |
 | `7span-directus`    | `directus/`    | Directus                                                            |
 | `7span-supabase`    | `supabase/`    | Supabase                                                            |
+| `7span-nodejs`      | `nodejs/`      | Node.js backends and APIs                                           |
 | `7span-devops`      | `devops/`      | Deployment, hosting, CI/CD and infrastructure                       |
 
 - **Technology**: a plugin with one skill keeps its `SKILL.md` at the top of its folder (`laravel/SKILL.md`); a new technology gets its own plugin and folder. In `web/`, each technology has its own folder (`web/tailwind/SKILL.md`). Use cases are sections inside it.
