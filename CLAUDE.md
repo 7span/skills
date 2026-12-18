@@ -11,7 +11,7 @@ A Claude Code marketplace (`7span`) with plugins split by stack, so people insta
 - `7span-web` (`web/`): HTML, CSS and Tailwind CSS.
 - `7span-admin-panel` (`admin-panel/`): patterns for designing and building admin panels and authenticated web apps, including the directory structure of list and item pages.
 - `7span-react` (`react/`, React and Next.js), `7span-vue` (`vue/`, Vue and Nuxt), `7span-ui` (`ui/`, UI design in Figma and Claude Design), `7span-devops` (`devops/`), `7span-laravel` (`laravel/`), `7span-flutter` (`flutter/`), `7span-directus` (`directus/`), `7span-supabase` (`supabase/`): one technology each.
-- `7span-qa` (`qa/`): QA work (test case generation for web and mobile apps, Playwright end-to-end tests, JMeter and k6 load tests, AI red teaming of LLM apps). Multi-file topics keep extra docs in `qa/references/` and scripts in `qa/snippets/<topic>/`.
+- `7span-qa` (`qa/`): QA work (test case generation for web and mobile apps, Playwright end-to-end tests). `qa/playwright-e2e.md` only points to the QASkills.sh Playwright E2E skill. Multi-file topics keep extra docs in `qa/references/` and scripts in `qa/snippets/<topic>/`.
 - `shadcn-design` (`shadcn-design/`): skills for shadcndesign.com Pro Blocks (Next.js) and the shadcn/ui kit for Figma.
 
 The `7span-*` plugins are documentation only: there is no build, lint or test tooling, and the snippets are reference files, not a runnable project.

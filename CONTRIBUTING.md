@@ -39,7 +39,7 @@ Skills are grouped into plugins by stack. Each plugin has its own folder:
 | `7span-directus`    | `directus/`    | Directus                                                            |
 | `7span-supabase`    | `supabase/`    | Supabase                                                            |
 | `7span-devops`      | `devops/`      | Deployment, hosting, CI/CD and infrastructure                       |
-| `7span-qa`          | `qa/`          | Test cases, test automation and AI red teaming                      |
+| `7span-qa`          | `qa/`          | Test cases and Playwright end-to-end tests                          |
 
 - **Technology**: a plugin with one skill keeps its `SKILL.md` at the top of its folder (`laravel/SKILL.md`); a new technology gets its own plugin and folder. In `web/`, each technology has its own folder (`web/tailwind/SKILL.md`). Use cases are sections inside it.
 - **Convention for every stack**: split it in two. The reasoning and recommended defaults go in a `<name>.md` file in `core/`, mapped in `core/SKILL.md`, with no code. The syntax, packages, file locations and examples go in each technology skill (for example `javascript/<name>.md`, or a section in `flutter/SKILL.md`).

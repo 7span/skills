@@ -206,7 +206,7 @@
     {
       "name": "7span-qa",
       "source": "./qa",
-      "description": "7Span QA rules: test case generation for web and mobile apps, Playwright end-to-end tests, JMeter and k6 load tests, and authorized AI red teaming of LLM apps.",
+      "description": "7Span QA rules: test case generation for web and mobile apps and Playwright end-to-end tests.",
       "version": "1.0.0",
       "strict": false,
       "skills": [
