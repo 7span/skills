@@ -55,6 +55,7 @@ Skills are split into plugins by stack, so you only install the rules for the st
 | `7span-directus`    | `directus`                                              | You use Directus as the backend                                     | `7span-core`, `7span-javascript`                  |
 | `7span-supabase`    | `supabase`                                              | You use Supabase as the backend                                     | `7span-core`, `7span-javascript`                  |
 | `7span-devops`      | `devops`                                                | You set up deployment, hosting, CI/CD or infrastructure             | `7span-core`                                      |
+| `7span-qa`          | `qa`                                                    | You write test cases or Playwright E2E tests                        | `7span-core`                                      |
 | `shadcn-design`     | Pro Blocks and Figma kit skills                         | You use shadcndesign.com (see below)                                | `7span-core`, `7span-javascript`, `7span-web`, `7span-react`, `7span-ui` |
 
 `7span-core` holds only the reasoning and defaults, so always install it with the stack plugin that shows the syntax. Directus and Supabase pair with `7span-javascript` because their generated types, SDK calls and Edge Functions are TypeScript.

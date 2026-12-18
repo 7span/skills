@@ -39,11 +39,13 @@ Skills are grouped into plugins by stack. Each plugin has its own folder:
 | `7span-directus`    | `directus/`    | Directus                                                            |
 | `7span-supabase`    | `supabase/`    | Supabase                                                            |
 | `7span-devops`      | `devops/`      | Deployment, hosting, CI/CD and infrastructure                       |
+| `7span-qa`          | `qa/`          | Test cases and Playwright end-to-end tests                          |
 
 - **Technology**: a plugin with one skill keeps its `SKILL.md` at the top of its folder (`laravel/SKILL.md`); a new technology gets its own plugin and folder. In `web/`, each technology has its own folder (`web/tailwind/SKILL.md`). Use cases are sections inside it.
 - **Convention for every stack**: split it in two. The reasoning and recommended defaults go in a `<name>.md` file in `core/`, mapped in `core/SKILL.md`, with no code. The syntax, packages, file locations and examples go in each technology skill (for example `javascript/<name>.md`, or a section in `flutter/SKILL.md`).
 - **Convention for one technology** (such as file naming in JavaScript): a `<name>.md` file in that technology's folder, mapped in its `SKILL.md`.
 - **Admin panel pattern** (how an admin panel or authenticated web app works): a `<name>.md` file in `admin-panel/`, mapped in its `SKILL.md`.
+- **QA** (test cases and test automation): a `<name>.md` file in `qa/`, mapped in its `SKILL.md`. If a topic needs more files, put extra docs in `qa/references/` and scripts in `qa/snippets/<topic>/`, linked from the topic file.
 - **Code snippet**: a real file (`.ts`, `.json`, ...) in `<skill-folder>/snippets/<use-case>/`, linked with a relative path from the `SKILL.md` that uses it. Don't paste snippets into markdown.
 - **shadcn-design**: each subfolder of `shadcn-design/` is a standalone skill with its own `SKILL.md`.
 

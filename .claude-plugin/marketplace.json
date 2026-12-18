@@ -204,6 +204,22 @@
       "license": "MIT"
     },
     {
+      "name": "7span-qa",
+      "source": "./qa",
+      "description": "7Span QA rules: test case generation for web and mobile apps and Playwright end-to-end tests.",
+      "version": "1.0.0",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "author": {
+        "name": "Harsh Kansagara",
+        "email": "harsh@7span.com"
+      },
+      "homepage": "https://github.com/7span/skills",
+      "license": "MIT"
+    },
+    {
       "name": "shadcn-design",
       "source": "./shadcn-design",
       "description": "Skills for shadcndesign.com: Pro Blocks for Next.js and the shadcn/ui kit for Figma.",

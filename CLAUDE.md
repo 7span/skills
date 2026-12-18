@@ -11,6 +11,7 @@ A Claude Code marketplace (`7span`) with plugins split by stack, so people insta
 - `7span-web` (`web/`): HTML, CSS and Tailwind CSS.
 - `7span-admin-panel` (`admin-panel/`): patterns for designing and building admin panels and authenticated web apps, including the directory structure of list and item pages.
 - `7span-react` (`react/`, React and Next.js), `7span-vue` (`vue/`, Vue and Nuxt), `7span-ui` (`ui/`, UI design in Figma and Claude Design), `7span-devops` (`devops/`), `7span-laravel` (`laravel/`), `7span-flutter` (`flutter/`), `7span-directus` (`directus/`), `7span-supabase` (`supabase/`): one technology each.
+- `7span-qa` (`qa/`): QA work (test case generation for web and mobile apps, Playwright end-to-end tests). `qa/playwright-e2e.md` only points to the QASkills.sh Playwright E2E skill. Multi-file topics keep extra docs in `qa/references/` and scripts in `qa/snippets/<topic>/`.
 - `shadcn-design` (`shadcn-design/`): skills for shadcndesign.com Pro Blocks (Next.js) and the shadcn/ui kit for Figma.
 
 The `7span-*` plugins are documentation only: there is no build, lint or test tooling, and the snippets are reference files, not a runnable project.
@@ -20,7 +21,7 @@ Marketplace owner: Harsh Kansagara (harsh@7span.com). Copyright: 7Span Internet 
 ## Structure
 
 - `.claude-plugin/marketplace.json` lists every plugin; it is the only manifest: each plugin is defined there with `"strict": false` and no `plugin.json` (each plugin sets `"source"` to its folder and lists its skill folders in `"skills"` relative to that source).
-- A plugin with one skill keeps that skill at the top of its folder: `<plugin-folder>/SKILL.md` plus the `<name>.md` files it maps, with `"skills": ["./"]` (e.g. `core/`, `javascript/`, `react/`, `vue/`, `ui/`, `devops/`, `laravel/`, `flutter/`, `admin-panel/`). The skill `name` matches the folder, invoked as `/7span-<folder>:<folder>` (e.g. `/7span-laravel:laravel`).
+- A plugin with one skill keeps that skill at the top of its folder: `<plugin-folder>/SKILL.md` plus the `<name>.md` files it maps, with `"skills": ["./"]` (e.g. `core/`, `javascript/`, `react/`, `vue/`, `ui/`, `devops/`, `laravel/`, `flutter/`, `admin-panel/`, `qa/`). The skill `name` matches the folder, invoked as `/7span-<folder>:<folder>` (e.g. `/7span-laravel:laravel`).
 - A plugin with several skills has one folder per skill: `web/<technology>/SKILL.md`, invoked as `/7span-web:<technology>`.
 - `core/`: each `<name>.md` holds only the reasoning and recommended defaults. The syntax, packages, file locations and examples for a convention go in the technology skill (`javascript/<name>.md`, or a section of `flutter/SKILL.md`, `web/html/SKILL.md`, `web/css/SKILL.md`, `web/tailwind/SKILL.md`, `laravel/`).
 - Snippets: `<skill-folder>/snippets/<use-case>/` as real files (`.ts`, `.json`, ...), not pasted into markdown. Link them with relative paths from the `SKILL.md` that uses them.
